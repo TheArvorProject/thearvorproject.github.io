@@ -1,9 +1,9 @@
 ztslo.start
 }
-define variable VERSION as "11.1"
-define variable DESCRIPTION as "This update adds Weld 6.2.0, rewrites NSM in C++26, and deprecates arvorctl."
+define variable VERSION as "12"
+define variable DESCRIPTION as "Adds Weld 6.3.0 with syntax more similar to APT."
 define variable REPOSITORY_NUMBER as "1"
-define variable WELD_REPOSITORY as "hollywood"
+define variable WELD_REPOSITORY as "alameda"
 define variable DEBIAN_REPOSITORY as "deb http://deb.debian.org/debian trixie main contrib non-free non-free-firmware"
 }
 ztslo.end
