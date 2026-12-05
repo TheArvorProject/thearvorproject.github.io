@@ -1,9 +1,9 @@
 ztslo.start
 }
-define variable VERSION as "12"
-define variable DESCRIPTION as "Adds Weld 6.3.0 with syntax more similar to APT."
+define variable VERSION as "12.1"
+define variable DESCRIPTION as "Adds Weld 6.3.1: Spelling corrections, -on-reboot command to apply transactions after a reboot."
 define variable REPOSITORY_NUMBER as "1"
-define variable WELD_REPOSITORY as "alameda"
+define variable WELD_REPOSITORY as "bakersfield"
 define variable DEBIAN_REPOSITORY as "deb http://deb.debian.org/debian trixie main contrib non-free non-free-firmware"
 }
 ztslo.end
