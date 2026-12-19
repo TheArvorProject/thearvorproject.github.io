@@ -1,0 +1,21 @@
+Arvor Open Source Team Code Of Coduct (AOCC)
+
+Section 1 — You MUST:
+
+- Respect collaborators, staff, and members on social media and communication platforms, and the Git repository (aka GitHub, GitLab, etc.).
+
+- Respect codes and their licenses when modifying or sharing them. 
+
+- Discuss in a respectful manner, without insults or racial, homophobic, or any other type of offensive language.
+
+Section 2 — You CANNOT:
+
+- Use racial, homophobic, or any other type of offensive language to refer to anyone, even friends and code colleagues. (Punishment: Mute from 7 days to Permanent Ban)
+
+- Sharing NSFW (Not Safe for Work) or NSFL (Not Safe For Life) content, this includes but is not limited to: explicit pornographic content, gore content, CSAM (Child Sexual Abuse Material), ASAM (Animal Sexual Abuse Material), Revenge Porn or Soft Porn. (Punishment: Ban to Legal Reports under the American Law, based on the content.)
+
+- Disrespecting The Arvor Project's collaborators and administrators, as well as partner organizations and/or organizations belonging to The Arvor Project (Grunwil's Overlay File System, for example) (punishment: Warn to an Mute)
+
+- Attempting to Bypass Moderation by Using Euphemisms or Dog Whistles 
+
+- Violating the Terms of Service of the platforms this organization uses (e.g., GitHub, Discord, or others). (Punishment: Ban to a Report)
